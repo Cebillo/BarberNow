@@ -140,3 +140,16 @@ Las pruebas (JUnit 5) cubren registro, contraseñas, inicio de sesión, servicio
 
 1. **Registro de cliente y reserva de cita:** menú invitado `2 → 3`; menú cliente `3` y `4`.
 2. **Administración de la barbería:** iniciar sesión con `luis@babernow.com`; menú administrador `3`, `5` y `2`.
+
+## 👥 Créditos y Colaboradores
+
+<div align="center">
+
+| Avatar | Usuario de GitHub | Perfil |
+| :---: | :--- | :--- |
+| <img src="https://github.com/JoseCamilo667.png" width="40" style="border-radius: 50%;"> | **JoseCamilo667** | [@JoseCamilo667](https://github.com/JoseCamilo667) |
+| <img src="https://github.com/Davidluna28.png" width="40" style="border-radius: 50%;"> | **Davidluna28** | [@Davidluna28](https://github.com/Davidluna28) |
+| <img src="https://github.com/Cebillo.png" width="40" style="border-radius: 50%;"> | **Cebillo** | [@Cebillo](https://github.com/Cebillo) |
+| <img src="https://github.com/tyronx7.png" width="40" style="border-radius: 50%;"> | **tyronx7** | [@tyronx7](https://github.com/tyronx7) |
+
+</div>
