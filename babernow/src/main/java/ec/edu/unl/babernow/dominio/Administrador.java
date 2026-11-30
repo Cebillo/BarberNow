@@ -1,10 +1,12 @@
 package ec.edu.unl.babernow.dominio;
 
+
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
-/** El administrador solo ve citas, agrega/quita servicios y agrega barberos de SU negocio. */
+
+/** El administrador solo puede ver las citas, agrega/quita servicios y agrega barberos de SU negocio. */
 public class Administrador extends Usuario {
 
     private final String cargo;
