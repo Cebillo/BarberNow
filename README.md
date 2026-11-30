@@ -73,7 +73,10 @@ javac -encoding UTF-8 -d out $(find src/main/java -name "*.java")
 java -cp out ec.edu.unl.babernow.vista.Main
 ```
 # Ejemplos de Ejcución 
-##
+## OPCION 1. Ver barberías
+<img width="472" height="570" alt="OPCION 1 -BARBERIAS" src="https://github.com/user-attachments/assets/1964e04f-c1bd-40ae-87d5-c202926f4b74" />
+
+
 ## 🔑 Cuentas de ejemplo
 
 > Solo para pruebas.
