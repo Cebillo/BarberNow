@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/** El barbero es un usuario: tiene correo y contraseña propios para entrar al sitio. */
+/** El barbero es un usuario: tiene correo y contraseña propios para poder entrar al sitio. */
 public class Barbero extends Usuario {
 
     private final String especialidad;
