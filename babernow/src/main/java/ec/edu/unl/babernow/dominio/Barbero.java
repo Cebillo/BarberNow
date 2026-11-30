@@ -43,6 +43,9 @@ public class Barbero extends Usuario {
     }
 
     void agregarCita(Cita cita) {
+        if (cita == null) {
+        throw new IllegalArgumentException("La cita no puede ser nula.");
+        }
         if (cita.getBarbero() != this) {
             throw new IllegalArgumentException("La cita pertenece a otro barbero.");
         }
