@@ -33,6 +33,7 @@ public abstract class Usuario {
             throw new IllegalArgumentException("El id del usuario debe ser mayor que cero.");
         }
         validarTexto(nombre, "nombre");
+        validarTexto(rol, "rol");
         if (correo == null || !CORREO.matcher(correo.trim()).matches()) {
             throw new IllegalArgumentException("El correo ingresado no tiene un formato válido.");
         }
