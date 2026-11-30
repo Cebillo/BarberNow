@@ -5,7 +5,7 @@ import ec.edu.unl.babernow.dominio.Barbero;
 import ec.edu.unl.babernow.dominio.Cliente;
 import ec.edu.unl.babernow.dominio.Negocio;
 import ec.edu.unl.babernow.dominio.Usuario;
-import java.time.LocalTime;
+import java.time.LocalTime; 
 import java.util.ArrayList;
 import java.util.List;
 
