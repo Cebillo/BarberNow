@@ -27,6 +27,6 @@ public class PruebaPolimorfica {
         }
 
         // Para la pregunta de control 2: descomente la línea y capture el error del IDE.
-        // Usuario u = new Usuario(9, "Ana", "ana@mail.com", "Clave#123", "CLIENTE");
+         Usuario u = new Usuario(9, "Ana", "ana@mail.com", "Clave#123", "CLIENTE");
     }
 }
