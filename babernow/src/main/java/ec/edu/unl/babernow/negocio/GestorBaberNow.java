@@ -84,6 +84,9 @@ public class GestorBaberNow {
 
     // ---------- administrador ----------
     public Barbero crearBarbero(Administrador admin, String nombre, String especialidad, String correo, String clave) {
+        if (admin == null) {
+            throw new IllegalArgumentException("El administrador no puede ser nulo.");
+        }
         Barbero nuevo = new Barbero(nuevoId(), nombre, correo, clave, especialidad);
         registrarPersonal(admin, nuevo);
         return nuevo;
