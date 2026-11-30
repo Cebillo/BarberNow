@@ -102,6 +102,9 @@ public class GestorBaberNow {
     }
 
     public Cita reservarCita(Cliente cliente, int idNegocio, int idBarbero, int idServicio, LocalDateTime fecha) {
+        if (cliente == null) {
+            throw new IllegalArgumentException("Debe iniciar sesión como cliente.");
+        }
         Negocio n = buscarNegocio(idNegocio);
         Barbero barbero = null;
         for (Barbero b : n.getBarberos()) {
