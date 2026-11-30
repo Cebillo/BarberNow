@@ -28,7 +28,7 @@ Administrador  Ver su barbería, ver sus citas, agregar/quitar servicios, agrega
 - Los ids de los barberos son aleatorios de 6 cifras: cópialos de "Ver barberías".
 - Formato de fecha y hora al reservar: aaaa-mm-dd y hh:mm (por ejemplo 2026-12-01 y 10:00).
 
-## Cambios de la APE-05 (herencia y polimorfismo)
+## Cambios de la APE-04 (herencia y polimorfismo)
 - `Usuario` (abstract): atributos `protected` (nombre, correo) y métodos abstractos `mostrarDatos()` y `citasVisibles()`.
 - `Cliente`, `Barbero` y `Administrador` los sobrescriben con `@Override`.
 - `GestorBaberNow.citasVisibles` ya no usa `instanceof`: llama `u.citasVisibles()` (polimorfismo).
