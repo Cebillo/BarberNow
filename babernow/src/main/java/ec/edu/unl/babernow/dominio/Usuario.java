@@ -8,6 +8,7 @@ import java.util.regex.Pattern;
 import javax.crypto.SecretKeyFactory;
 import javax.crypto.spec.PBEKeySpec;
 
+
 /** Base de todos los usuarios. La contraseña nunca se guarda en texto plano. */
 public abstract class Usuario {
 
