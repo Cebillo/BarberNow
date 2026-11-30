@@ -70,6 +70,9 @@ public class Negocio {
 
     /** La cita debe empezar y terminar el mismo día, dentro del horario de atención. */
     public boolean dentroDeHorario(LocalDateTime inicio, int duracionMinutos) {
+        if (inicio == null || duracionMinutos <= 0) {
+            return false;
+        }
         LocalDateTime fin = inicio.plusMinutes(duracionMinutos);
         return fin.toLocalDate().equals(inicio.toLocalDate())
                 && !inicio.toLocalTime().isBefore(apertura)
