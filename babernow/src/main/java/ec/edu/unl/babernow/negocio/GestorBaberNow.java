@@ -107,6 +107,7 @@ public class GestorBaberNow {
         for (Barbero b : n.getBarberos()) {
             if (b.getId() == idBarbero) {
                 barbero = b;
+                break;
             }
         }
         return cliente.reservarCita(n, barbero, buscarServicio(n, idServicio), fecha);
